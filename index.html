@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohit Dubey - ASP.NET Core Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+   </head>
+<body>
+    <!-- Loading Spinner -->
+    <div id="loading-spinner" class="loading-spinner">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span>Mohit Dubey</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#education" class="nav-link">Education</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    HI!, I'm <span class="highlight">Mohit Dubey</span>
+                </h1>
+                <h2 class="hero-subtitle">Full-Stack ASP.NET Developer</h2>
+                <p class="hero-tagline" id="typewriter">Building robust, scalable web applications with modern technologies</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn--primary">Contact Me</a>
+                    <a href="./asets/Resume-mohit.pdf" target="_blank" class="btn btn--outline">Download Resume</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="code-snippet">
+                    <div class="code-header">
+                        <div class="code-dots">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                        <span class="code-title">Program.cs</span>
+                    </div>
+                    <div class="code-content">
+                        <span class="code-line"><span class="keyword">var</span> builder = WebApplication.CreateBuilder(args);</span>
+                        <span class="code-line">builder.Services.AddMvc();</span>
+                        <span class="code-line"><span class="keyword">var</span> app = builder.Build();</span>
+                        <span class="code-line">app.MapGet("/" , () => "Hello World!");</span>
+                        <span class="code-line">app.Run();</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <p class="section-subtitle">Get to know more about my background and experience</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I'm a passionate <b>ASP.NET Core</b> full-stack developer dedicated to transforming innovative ideas into powerful Web Applications.
+                        with a strong foundation in both front-end and back-end technologies, I specialze in creating dynamic and user-centric experience that bridge the gap between functionality and aesthetics.</p>
+                    <p>To strengthen my skills further, I completed 1.5 years of training in .NET technology from hyderabad, where I worked on practical assignments and learned how to apply industry-standard practices in application development, debugging, and deployment.</p>    
+                    <p>My expertise spans across the entire web development stack, from designing databases and APIs to creating responsive, user-friendly interfaces. I'm always eager to learn new technologies and tackle challenging projects.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <h3 class="stat-number">1.5</h3>
+                        <p class="stat-label">Years of Training in .NET</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3 class="stat-number">5</h3>
+                        <p class="stat-label">Projects Completed</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3 class="stat-number">2</h3>
+                        <p class="stat-label">Years Experience</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Skills & Technologies</h2>
+                <p class="section-subtitle">Technologies I work with on a daily basis</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3 class="skill-category-title">Technologies & Frameworks</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">ASP.NET Core MVC</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">C#</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Entity Framework Core</span>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">ADO.NET</span>
+                                <span class="skill-percentage">95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="95"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">ASP.NET Web API</span>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="80"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="skill-category-title">Frontend Development</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">HTML5</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">CSS3</span>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">JavaScript</span>
+                                <span class="skill-percentage">75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="75"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Bootstrap</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">jQuery</span>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="80"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="skill-category-title">Tools & Others</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Git & GitHub</span>
+                                <span class="skill-percentage">70%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="70"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Visual Studio</span>
+                                <span class="skill-percentage">95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="95"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">SQL Server</span>
+                                <span class="skill-percentage">65%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="65"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">IIS (deployment)</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Postman</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="85"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Projects</h2>
+                <p class="section-subtitle">Some of my recent work and side projects</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="./asets/Ecom.png" alt="E-Commerce">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/mohitdubey3/ECommerceWeb" class="project-link" target="_blank">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="https://github.com/mohitdubey3/ECommerceWeb" class="project-link" target="_blank">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">ECommerce WebApp</h3>
+                        <p class="project-description">Full-featured online shopping platform with payment integration, user management, and admin dashboard.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">ASP.NET Core MVC</span>
+                            <span class="tech-tag">Razor Pages</span>
+                            <span class="tech-tag">Entity Framework</span>
+                            <span class="tech-tag">SQL Server</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="./asets/TechBlog.png" alt="Task Management System">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/mohitdubey3/BlogPostWebApp" class="project-link" target="_blank">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="https://github.com/mohitdubey3/BlogPostWebApp" class="project-link" target="_blank">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Blog Post WebApp</h3>
+                        <p class="project-description">Built a Blog post web application in which users can read blogs by category and can comment when user logedin.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">ASP.NET Core MVC</span>
+                            <span class="tech-tag">Identity</span>
+                            <span class="tech-tag">Entity Framework</span>
+                            <span class="tech-tag">jQuery</span>
+                            <span class="tech-tag">Bootstrap</span>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="./asets/TasteTown.png" alt="Taste Restaurent">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/mohitdubey3/RestaurantManageWebApp.git" class="project-link" target="_blank">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="https://github.com/mohitdubey3/RestaurantManageWebApp.git" class="project-link" target="_blank">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">RestaurantManageWebApp</h3>
+                        <p class="project-description">Built a full-stack restaurant management system enabling users to browse menu items, view available ingredients, and manage inventory through CRUD operations.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">ASP.NET Core MVC</span>
+                            <span class="tech-tag">Entity Framework Core</span>
+                            <span class="tech-tag"> ASP.NET Core Identity</span>
+                            <span class="tech-tag">Bootstrap</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Education</h2>
+                <p class="section-subtitle">My Educational journey and Courseworks</p>
+            </div>
+            <div class="education-content">
+                    <div class="education-card">
+                        <h4 class="education-degree">Master of Computer Application (MCA)</h4>
+                        <p class="education-institution">AISECT University, Hazaribag [Jharkhand]</p>
+                        <span class="education-year">2024 - 2026</span>
+                        <p class="education-details">Relevant Coursework: Database and management system, Object-Oriented Programming,
+                            <br/> 
+                             Software Development, It, Oop with Java, Web Technology, AI, Algorithm Design</p>
+                    </div>
+                    <div class="education-card">
+                        <h4 class="education-degree">Completed hands-on full-stack development training in .NET Core.</h4>
+                        <p class="education-institution">NARESH IT, HYDERABAD</p>
+                        <span class="education-year">2023 - 2024</span>
+                        <p class="education-details">their, I learn: C#, ASP.NET Core, MVC Core, Blazor, JavaScript, SQL Server, LINQ,
+                            <br/>
+                            Entity Framework Core, REST APIs, Visual Studio, IIS, Postman</p>
+                    </div>
+                    <div class="education-card">
+                        <h4 class="education-degree">Bachelor Of Computer Application (BCA)</h4>
+                        <p class="education-institution">VEER KUNWAR SINGH UNIVERSITY, ARA [BIHAR]</p>
+                        <span class="education-year">2019 - 2022</span>
+                        <p class="education-details">Relevant Coursework: Data Structure And Algorithm, Design and analysis of algorithm,
+                            <br/> 
+                            Computer Architecture, c & c++, java, Computer Network , Operating System, RDBMS.</p>
+                    </div>
+                    <div class="education-card">
+                        <h4 class="education-degree">Senior Secondary (Intermediate)</h4>
+                        <p class="education-institution">BIHAR SCHOOL EXAMINATION BOARD, PATNA</p>
+                        <span class="education-year">2017 - 2019</span>
+                        <p class="education-details">Relevant Coursework: Physics, Chemistry, Mathematics, English, Html, Css, Computer kyp</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">I am excited to connect with like-minded professionals and contribute to innovative Projects that make a difference.</p>
+                <br/>
+                <p class="section-subtitle">Let's Collaborate to turn vision into reality !</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Name</label>
+                            <input type="text" id="name" name="name" class="form-control" required>
+                            <span class="error-message" id="name-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" id="email" name="email" class="form-control" required>
+                            <span class="error-message" id="email-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject" class="form-label">Subject</label>
+                            <input type="text" id="subject" name="subject" class="form-control" required>
+                            <span class="error-message" id="subject-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea id="message" name="message" rows="5" class="form-control" required></textarea>
+                            <span class="error-message" id="message-error"></span>
+                        </div>
+                        <button type="submit" class="btn btn--primary btn--full-width">Send Message</button>
+                    </form>
+                </div>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>mohitkdb@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+91 82280-0**60</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Delhi, India</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/mohitdubey3/" target="_blank" class="social-link">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://github.com/mohitdubey3/" target="_blank" class="social-link">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://t.me/Mohitdube3" target="_blank" class="social-link">
+                            <i class="fa-brands fa-telegram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <p>&copy; 2025 M😊hit Dubey. All rights reserved.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button id="back-to-top" class="back-to-top">
+        <span>🔝</span>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
